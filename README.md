@@ -1,7 +1,11 @@
 # G&W Ebook Reader — v1.0.0
 
+
+
 Standalone Retro-Go SD homebrew e-book reader for the Game & Watch.
 Author: **dadagm**
+
+![screenshot](./cover-final-704x384.png)
 
 - Version: `v1.0.0` (single source of truth: `CORE_VERSION` in the Makefile)
 - 320×240 interface, 8 background styles
